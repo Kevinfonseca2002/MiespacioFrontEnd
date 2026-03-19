@@ -1,0 +1,34 @@
+<header class="public-header">
+  <div class="public-header__container">
+
+    <a routerLink="/" class="logo">
+      <img src="assets/images/headerMiEspacio2.png" alt="MiEspacio">
+    </a>
+
+    <nav class="nav-desktop">
+      <a routerLink="/">Inicio</a>
+      <a routerLink="/projects">Obras</a>
+      <a routerLink="/services">Servicios</a>
+      <a routerLink="/quotation">Cotizaciones</a>
+    </nav>
+
+    <a routerLink="/login" class="login-btn">
+      Iniciar sesión
+    </a>
+
+    <button class="menu-btn" (click)="toggleMenu()">
+      ☰
+    </button>
+
+  </div>
+
+  @if (menuOpen()) {
+    <div class="mobile-menu">
+      <a routerLink="/">Inicio</a>
+      <a routerLink="/projects">Obras</a>
+      <a routerLink="/services">Servicios</a>
+      <a routerLink="/quotation">Cotizaciones</a>
+      <a routerLink="/login">Iniciar sesión</a>
+    </div>
+  }
+</header>
